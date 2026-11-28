@@ -604,7 +604,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const item = visibleItems[currentLightboxIndex];
     const img = item.querySelector('img');
 
-    lightboxImg.src = img?.getAttribute('src') || '';
+    lightboxImg.src = img?.currentSrc || img?.getAttribute('src') || '';
     lightboxImg.alt = img?.getAttribute('alt') || '';
     lightboxTitle.textContent = item.dataset.title || '';
     lightboxMeta.textContent = item.dataset.meta || '';
