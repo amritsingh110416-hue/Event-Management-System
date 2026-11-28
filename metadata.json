@@ -1,0 +1,6 @@
+{
+  "name": "Eventify",
+  "description": "Eventify is a full-service event management studio producing weddings, milestone birthdays, corporate summits, live concerts, college festivals, and championship sporting events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

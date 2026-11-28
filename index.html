@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eventify — Full-Service Event Management &amp; Production</title>
+    <meta
+      name="description"
+      content="Eventify is a full-service event management studio producing weddings, milestone birthdays, corporate summits, live concerts, college festivals, and championship sporting events."
+    />
+    <meta property="og:title" content="Eventify — Full-Service Event Management &amp; Production" />
+    <meta
+      property="og:description"
+      content="Eventify designs and produces weddings, milestone celebrations, corporate summits, live concerts, college festivals, and championship sporting events."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Outfit (Display) + Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- =========================================================
+         STICKY NAVIGATION BAR (3-Zone Contract)
+         ========================================================= -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <!-- Zone 1: Single-element brand wordmark -->
+        <a href="#hero" class="brand-wordmark" aria-label="Eventify Home">Eventify</a>
+
+        <!-- Zone 2: Desktop navigation links -->
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a href="#about" class="nav-link" data-nav="about">About</a>
+          <a href="#events" class="nav-link" data-nav="events">Events</a>
+          <a href="#services" class="nav-link" data-nav="services">Services</a>
+          <a href="#gallery" class="nav-link" data-nav="gallery">Gallery</a>
+          <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+        </nav>
+
+        <!-- Zone 3: Single primary action + mobile menu button -->
+        <div class="header-actions">
+          <a href="#booking" class="btn btn-gold btn-header">Book Event</a>
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-backdrop" id="mobile-backdrop" hidden></div>
+      <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+        <div class="mobile-drawer-links">
+          <a href="#about" class="mobile-nav-link">About</a>
+          <a href="#events" class="mobile-nav-link">Events</a>
+          <a href="#services" class="mobile-nav-link">Services</a>
+          <a href="#gallery" class="mobile-nav-link">Gallery</a>
+          <a href="#testimonials" class="mobile-nav-link">Testimonials</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+        <div class="mobile-drawer-cta">
+          <a href="#booking" class="btn btn-gold btn-full">Book Your Event</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- =========================================================
+           HERO SECTION
+           ========================================================= -->
+      <section class="hero-section" id="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="/src/assets/images/hero_eventify_gala_1795834710434.jpg"
+            alt="Eventify luxury glass pavilion gala production with warm gold chandeliers and deep navy ambient lighting"
+            class="hero-img"
+            referrerpolicy="no-referrer"
+          />
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-copy reveal-fade-up">
+            <p class="hero-kicker">Architecture, Logistics &amp; Live Production</p>
+            <h1 class="hero-title">
+              Precision event production built for moments that matter.
+            </h1>
+            <p class="hero-subtitle">
+              From 80-guest architectural weddings to 25,000-capacity music festivals and executive
+              summits, Eventify handles venue sourcing, technical stagecraft, and on-site show
+              calling under one roof.
+            </p>
+            <div class="hero-actions">
+              <a href="#booking" class="btn btn-gold btn-lg">Book Your Event</a>
+              <a href="#events" class="btn btn-ghost-light btn-lg">Explore Event Categories</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full-width 4-Column Quantitative Proof Strip -->
+        <div class="hero-metrics-bar">
+          <div class="container metrics-grid">
+            <div class="metric-item">
+              <span class="metric-value tabular-nums" data-counter="480" data-suffix="+">0</span>
+              <span class="metric-label">Events Produced Since 2019</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value tabular-nums" data-counter="98" data-suffix=".4%">0</span>
+              <span class="metric-label">On-Schedule Cue Delivery</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value tabular-nums" data-counter="1200" data-suffix="K+">0</span>
+              <span class="metric-label">Guests Hosted Safely</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value tabular-nums" data-counter="34" data-suffix="">0</span>
+              <span class="metric-label">Cities &amp; Arena Partners</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           ABOUT SECTION
+           ========================================================= -->
+      <section class="section section-light" id="about">
+        <div class="container about-grid">
+          <div class="about-copy reveal-slide-left">
+            <p class="section-kicker">About Eventify</p>
+            <h2 class="section-title">
+              Built like a production house, run with operational discipline.
+            </h2>
+            <p class="section-lead">
+              Most agencies split creative direction from technical execution. Eventify unites
+              spatial designers, audio-visual engineers, and hospitality directors in a single
+              project command team so budgets stay predictable and every cue lands on time.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-row">
+                <span class="pillar-index tabular-nums">01.</span>
+                <div>
+                  <h3 class="pillar-title">Single-Point Command Team</h3>
+                  <p class="pillar-text">
+                    One dedicated executive producer oversees contracts, municipal permits, CAD
+                    floorplans, and vendor load-ins from day one through strike.
+                  </p>
+                </div>
+              </div>
+              <div class="pillar-row">
+                <span class="pillar-index tabular-nums">02.</span>
+                <div>
+                  <h3 class="pillar-title">In-House Technical Stagecraft</h3>
+                  <p class="pillar-text">
+                    Custom lighting plots, line-array acoustics, LED staging, and broadcast feeds
+                    engineered directly by our production crew.
+                  </p>
+                </div>
+              </div>
+              <div class="pillar-row">
+                <span class="pillar-index tabular-nums">03.</span>
+                <div>
+                  <h3 class="pillar-title">Transparent Milestone Budgeting</h3>
+                  <p class="pillar-text">
+                    Itemized cost schedules, verified vendor rate cards, and real-time contingency
+                    tracking with zero hidden markups.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visual reveal-slide-right">
+            <figure class="about-figure">
+              <div class="img-frame img-fallback-light">
+                <img
+                  src="/src/assets/images/event_corporate_1795834711805.jpg"
+                  alt="Eventify keynote stage lighting and curved architectural LED wall during a corporate summit"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="about-caption">
+                <span>14-Day Turnaround Capability</span>
+                <span aria-hidden="true">·</span>
+                <span>120+ Vetted Regional Vendors</span>
+                <span aria-hidden="true">·</span>
+                <span>24/7 Show-Week Command Desk</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           EVENT CATEGORIES SECTION (6 Categories)
+           ========================================================= -->
+      <section class="section section-navy" id="events">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <p class="section-kicker section-kicker-gold">Event Categories</p>
+            <h2 class="section-title section-title-light">
+              Six specialized production verticals, tailored to scale.
+            </h2>
+            <p class="section-subtitle section-subtitle-light">
+              Select any category below to inspect our scope or jump directly into an instant
+              production brief pre-configured for your event type.
+            </p>
+          </div>
+
+          <div class="events-grid">
+            <!-- 1. Weddings -->
+            <article class="event-card reveal-fade-up">
+              <div class="event-card-media img-fallback-dark">
+                <img
+                  src="/src/assets/images/event_wedding_1795834710107.jpg"
+                  alt="Candlelit luxury conservatory wedding reception with white orchid centerpieces and navy velvet accents"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="event-card-body">
+                <p class="event-meta">Private &amp; Destination · 80–1,200 Guests</p>
+                <h3 class="event-card-title">Weddings</h3>
+                <p class="event-card-desc">
+                  Multi-day ceremony choreography, bespoke floral architecture, guest concierge
+                  logistics, and warm candlelit reception staging.
+                </p>
+                <button
+                  type="button"
+                  class="btn-card-action"
+                  data-book-category="Weddings"
+                >
+                  Plan This Event
+                  <span class="arrow-icon" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 2. Birthdays -->
+            <article class="event-card reveal-fade-up">
+              <div class="event-card-media img-fallback-dark">
+                <img
+                  src="/src/assets/images/event_birthday_1795834710561.jpg"
+                  alt="Twilight rooftop terrace milestone birthday dinner with warm amber lights and floral table setting"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="event-card-body">
+                <p class="event-meta">Milestone Soirees · 25–400 Guests</p>
+                <h3 class="event-card-title">Birthdays</h3>
+                <p class="event-card-desc">
+                  Private rooftop terraces, curated tasting menus, live DJs or chamber ensembles,
+                  and custom spatial styling for unforgettable milestones.
+                </p>
+                <button
+                  type="button"
+                  class="btn-card-action"
+                  data-book-category="Birthdays"
+                >
+                  Plan This Event
+                  <span class="arrow-icon" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 3. Corporate Events -->
+            <article class="event-card reveal-fade-up">
+              <div class="event-card-media img-fallback-dark">
+                <img
+                  src="/src/assets/images/event_corporate_1795834711805.jpg"
+                  alt="Executive corporate product launch keynote stage with curved panoramic screen"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="event-card-body">
+                <p class="event-meta">Summits &amp; Launches · 100–5,000 Delegates</p>
+                <h3 class="event-card-title">Corporate Events</h3>
+                <p class="event-card-desc">
+                  Keynote stage design, multi-track breakout routing, broadcast-ready AV, and
+                  executive hospitality for conferences and brand launches.
+                </p>
+                <button
+                  type="button"
+                  class="btn-card-action"
+                  data-book-category="Corporate Events"
+                >
+                  Plan This Event
+                  <span class="arrow-icon" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 4. Concerts -->
+            <article class="event-card reveal-fade-up">
+              <div class="event-card-media img-fallback-dark">
+                <img
+                  src="/src/assets/images/event_concert_1795834712157.jpg"
+                  alt="Live music concert mainstage with golden amber and deep purple volumetric stage beams"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="event-card-body">
+                <p class="event-meta">Touring &amp; Arena · 1,000–30,000 Attendees</p>
+                <h3 class="event-card-title">Concerts</h3>
+                <p class="event-card-desc">
+                  Full truss rigging, timecoded lighting arrays, FOH sound engineering, artist
+                  hospitality, and high-throughput perimeter security.
+                </p>
+                <button
+                  type="button"
+                  class="btn-card-action"
+                  data-book-category="Concerts"
+                >
+                  Plan This Event
+                  <span class="arrow-icon" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 5. College Festivals (Custom Architectural SVG Visual) -->
+            <article class="event-card reveal-fade-up">
+              <div class="event-card-media event-svg-artwork" aria-label="Illustrated architectural festival amphitheater and stage light rig">
+                <svg
+                  viewBox="0 0 480 360"
+                  class="festival-svg zoom-img"
+                  role="img"
+                  aria-label="Architectural festival mainstage truss and geometric soundwaves"
+                >
+                  <defs>
+                    <linearGradient id="festSky" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#090F24" />
+                      <stop offset="60%" stop-color="#1E1448" />
+                      <stop offset="100%" stop-color="#0B1120" />
+                    </linearGradient>
+                    <linearGradient id="beamGold" x1="0.5" y1="0" x2="0.5" y2="1">
+                      <stop offset="0%" stop-color="#E5C158" stop-opacity="0.6" />
+                      <stop offset="100%" stop-color="#E5C158" stop-opacity="0" />
+                    </linearGradient>
+                    <linearGradient id="beamPurple" x1="0.5" y1="0" x2="0.5" y2="1">
+                      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55" />
+                      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="480" height="360" fill="url(#festSky)" />
+                  <!-- Atmospheric radial glow -->
+                  <circle cx="240" cy="185" r="130" fill="#6D28D9" opacity="0.2" />
+                  <!-- Light beams -->
+                  <polygon points="130,68 45,295 165,295" fill="url(#beamPurple)" />
+                  <polygon points="240,56 170,295 310,295" fill="url(#beamGold)" />
+                  <polygon points="350,68 315,295 435,295" fill="url(#beamPurple)" />
+                  <!-- Stage Truss Frame -->
+                  <rect x="64" y="54" width="352" height="10" rx="2" fill="#1E293B" stroke="#E5C158" stroke-width="1.2" />
+                  <rect x="64" y="54" width="12" height="216" fill="#1E293B" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+                  <rect x="404" y="54" width="12" height="216" fill="#1E293B" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+                  <!-- Rigging Crossbars -->
+                  <path d="M64 64 L76 88 L64 112 L76 136 L64 160 L76 184 L64 208" stroke="rgba(229,193,88,0.45)" stroke-width="1" fill="none" />
+                  <path d="M416 64 L404 88 L416 112 L404 136 L416 160 L404 184 L416 208" stroke="rgba(229,193,88,0.45)" stroke-width="1" fill="none" />
+                  <!-- Center Stage LED Arch -->
+                  <rect x="132" y="108" width="216" height="118" rx="6" fill="#0F172A" stroke="rgba(167,139,250,0.45)" stroke-width="1.5" />
+                  <circle cx="240" cy="167" r="42" fill="none" stroke="#E5C158" stroke-width="1.5" opacity="0.85" />
+                  <circle cx="240" cy="167" r="24" fill="none" stroke="#A78BFA" stroke-width="1.5" opacity="0.85" />
+                  <circle cx="240" cy="167" r="6" fill="#E5C158" />
+                  <!-- Stage Deck -->
+                  <polygon points="84,258 396,258 430,296 50,296" fill="#141C33" stroke="rgba(229,193,88,0.4)" stroke-width="1.2" />
+                  <!-- Amphitheater Audience Tiers -->
+                  <path d="M24 316 Q240 294 456 316" stroke="rgba(167,139,250,0.4)" stroke-width="2" fill="none" />
+                  <path d="M12 336 Q240 314 468 336" stroke="rgba(229,193,88,0.35)" stroke-width="2" fill="none" />
+                  <!-- Spot Fixtures -->
+                  <circle cx="130" cy="68" r="4" fill="#A78BFA" />
+                  <circle cx="185" cy="68" r="4" fill="#E5C158" />
+                  <circle cx="240" cy="68" r="5" fill="#FDE68A" />
+                  <circle cx="295" cy="68" r="4" fill="#E5C158" />
+                  <circle cx="350" cy="68" r="4" fill="#A78BFA" />
+                </svg>
+              </div>
+              <div class="event-card-body">
+                <p class="event-meta">Campus Cultural &amp; Tech · 2,000–20,000 Students</p>
+                <h3 class="event-card-title">College Festivals</h3>
+                <p class="event-card-desc">
+                  Multi-stage campus fest architecture, sponsor booth fabrication, RFID wristband
+                  ticketing, headliner management, and safety operations.
+                </p>
+                <button
+                  type="button"
+                  class="btn-card-action"
+                  data-book-category="College Festivals"
+                >
+                  Plan This Event
+                  <span class="arrow-icon" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 6. Sports -->
+            <article class="event-card reveal-fade-up">
+              <div class="event-card-media img-fallback-dark">
+                <img
+                  src="/src/assets/images/event_sports_1795834711742.jpg"
+                  alt="Night championship sports stadium illuminated by architectural floodlights"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="event-card-body">
+                <p class="event-meta">Leagues &amp; Tournaments · 500–45,000 Spectators</p>
+                <h3 class="event-card-title">Sports</h3>
+                <p class="event-card-desc">
+                  Match-day stadium operations, VIP hospitality suites, broadcast lighting checks,
+                  athlete credentialing, and trophy presentation staging.
+                </p>
+                <button
+                  type="button"
+                  class="btn-card-action"
+                  data-book-category="Sports"
+                >
+                  Plan This Event
+                  <span class="arrow-icon" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SERVICES SECTION (Asymmetric Bento Grid)
+           ========================================================= -->
+      <section class="section section-light" id="services">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <p class="section-kicker">Core Capabilities</p>
+            <h2 class="section-title">
+              Every discipline required from concept sketch to final encore.
+            </h2>
+            <p class="section-subtitle">
+              Modular services you can commission as a turnkey production package or integrate
+              alongside your internal brand team.
+            </p>
+          </div>
+
+          <div class="bento-grid">
+            <!-- Span 2 Marquee Card -->
+            <article class="bento-card bento-span-2 bento-featured reveal-fade-up">
+              <div class="bento-header">
+                <span class="bento-num tabular-nums">01.</span>
+                <span class="bento-scope">Stagecraft &amp; Technical Engineering</span>
+              </div>
+              <h3 class="bento-title">Full-Scale Production, AV &amp; Lighting Architecture</h3>
+              <p class="bento-text">
+                We engineer 3D CAD venue layouts, truss weight calculations, concert-grade audio
+                arrays, and timecoded intelligent lighting rigs. Every technical cue is rehearsed
+                prior to doors opening so live programs run without friction.
+              </p>
+              <div class="bento-footer-meta">
+                <span>CAD Spatial Floorplans</span>
+                <span aria-hidden="true">/</span>
+                <span>Line-Array Audio</span>
+                <span aria-hidden="true">/</span>
+                <span>Live Broadcast Switching</span>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="bento-card reveal-fade-up">
+              <div class="bento-header">
+                <span class="bento-num tabular-nums">02.</span>
+                <span class="bento-scope">Sourcing &amp; Compliance</span>
+              </div>
+              <h3 class="bento-title">Venue Scouting &amp; Municipal Permitting</h3>
+              <p class="bento-text">
+                Access to private estates, industrial warehouses, convention halls, and outdoor
+                amphitheaters—complete with noise variance, fire safety, and insurance sign-offs.
+              </p>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="bento-card reveal-fade-up">
+              <div class="bento-header">
+                <span class="bento-num tabular-nums">03.</span>
+                <span class="bento-scope">Spatial &amp; Culinary</span>
+              </div>
+              <h3 class="bento-title">Bespoke Decor, Floral &amp; Menu Direction</h3>
+              <p class="bento-text">
+                Custom scenic carpentry, sculptural floral installations, linen curation, and
+                multi-course executive catering tailored to dietary protocols.
+              </p>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="bento-card reveal-fade-up">
+              <div class="bento-header">
+                <span class="bento-num tabular-nums">04.</span>
+                <span class="bento-scope">Guest Experience</span>
+              </div>
+              <h3 class="bento-title">Ticketing, Check-In &amp; Crowd Flow</h3>
+              <p class="bento-text">
+                NFC badge printing, QR gate scanning, VIP transport dispatch, and trained guest
+                concierges capable of checking in 1,500+ guests per hour.
+              </p>
+            </article>
+
+            <!-- Span 2 Card 5 -->
+            <article class="bento-card bento-span-2 reveal-fade-up">
+              <div class="bento-header">
+                <span class="bento-num tabular-nums">05.</span>
+                <span class="bento-scope">Talent &amp; Commercial Operations</span>
+              </div>
+              <h3 class="bento-title">Artist Booking, Sponsor Activations &amp; Show Calling</h3>
+              <p class="bento-text">
+                Contract riders, greenroom hospitality, branded sponsor pavilions, and veteran show
+                callers managing run-of-show timing down to the second across simultaneous stages.
+              </p>
+              <div class="bento-footer-meta">
+                <span>Rider Fulfillment</span>
+                <span aria-hidden="true">/</span>
+                <span>Brand Pavilions</span>
+                <span aria-hidden="true">/</span>
+                <span>Minute-by-Minute Run Sheets</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           INTERACTIVE EVENT BOOKING SECTION
+           ========================================================= -->
+      <section class="section section-navy booking-section" id="booking">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <p class="section-kicker section-kicker-gold">Reserve Production Dates</p>
+            <h2 class="section-title section-title-light">
+              Configure your event brief and lock in a discovery call.
+            </h2>
+            <p class="section-subtitle section-subtitle-light">
+              Complete the validated project intake below. As you select your event type, guest
+              scale, and service tier, the live estimator updates crew and timeline projections.
+            </p>
+          </div>
+
+          <div class="booking-layout">
+            <!-- Left Column: Live Production Scope & Estimate Summary -->
+            <aside class="booking-summary-panel reveal-slide-left" aria-live="polite">
+              <div class="summary-top">
+                <p class="summary-eyebrow">Live Production Estimate</p>
+                <h3 class="summary-heading" id="summary-category">Corporate Events</h3>
+                <p class="summary-desc" id="summary-description">
+                  Keynote staging, audio-visual engineering, delegate check-in, and hospitality
+                  logistics.
+                </p>
+              </div>
+
+              <div class="summary-divider"></div>
+
+              <dl class="summary-specs">
+                <div class="spec-row">
+                  <dt>Selected Package</dt>
+                  <dd id="summary-tier">Signature Full-Service</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Estimated Guest Scale</dt>
+                  <dd id="summary-guests" class="tabular-nums">250 Guests</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Recommended Crew</dt>
+                  <dd id="summary-crew" class="tabular-nums">14 Specialists</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Ideal Lead Time</dt>
+                  <dd id="summary-lead" class="tabular-nums">6–10 Weeks</dd>
+                </div>
+                <div class="spec-row spec-row-highlight">
+                  <dt>Projected Investment</dt>
+                  <dd id="summary-budget" class="tabular-nums">$28,000 – $44,000</dd>
+                </div>
+              </dl>
+
+              <div class="summary-note">
+                <p>
+                  All estimates include dedicated producer oversight, 3D venue floorplans, vendor
+                  contracting, and full on-site show-day management.
+                </p>
+              </div>
+            </aside>
+
+            <!-- Right Column: Interactive Booking Form -->
+            <div class="booking-form-card reveal-slide-right">
+              <form id="booking-form" novalidate>
+                <div class="form-grid">
+                  <!-- Full Name -->
+                  <div class="form-field">
+                    <label for="book-name">Full Name <span aria-hidden="true">*</span></label>
+                    <input
+                      type="text"
+                      id="book-name"
+                      name="fullName"
+                      placeholder="e.g. Elena Rostova"
+                      autocomplete="name"
+                      required
+                    />
+                    <span class="field-error" id="error-book-name" role="alert"></span>
+                  </div>
+
+                  <!-- Email -->
+                  <div class="form-field">
+                    <label for="book-email">Work or Personal Email <span aria-hidden="true">*</span></label>
+                    <input
+                      type="email"
+                      id="book-email"
+                      name="email"
+                      placeholder="elena@company.com"
+                      autocomplete="email"
+                      required
+                    />
+                    <span class="field-error" id="error-book-email" role="alert"></span>
+                  </div>
+
+                  <!-- Phone -->
+                  <div class="form-field">
+                    <label for="book-phone">Phone Number <span aria-hidden="true">*</span></label>
+                    <input
+                      type="tel"
+                      id="book-phone"
+                      name="phone"
+                      placeholder="+1 (415) 555-0194"
+                      autocomplete="tel"
+                      required
+                    />
+                    <span class="field-error" id="error-book-phone" role="alert"></span>
+                  </div>
+
+                  <!-- Event Category -->
+                  <div class="form-field">
+                    <label for="book-category">Event Category <span aria-hidden="true">*</span></label>
+                    <select id="book-category" name="category" required>
+                      <option value="Weddings">Weddings</option>
+                      <option value="Birthdays">Birthdays</option>
+                      <option value="Corporate Events" selected>Corporate Events</option>
+                      <option value="Concerts">Concerts</option>
+                      <option value="College Festivals">College Festivals</option>
+                      <option value="Sports">Sports</option>
+                    </select>
+                    <span class="field-error" id="error-book-category" role="alert"></span>
+                  </div>
+
+                  <!-- Event Date -->
+                  <div class="form-field">
+                    <label for="book-date">Target Event Date <span aria-hidden="true">*</span></label>
+                    <input type="date" id="book-date" name="eventDate" required />
+                    <span class="field-error" id="error-book-date" role="alert"></span>
+                  </div>
+
+                  <!-- Guest Count -->
+                  <div class="form-field">
+                    <label for="book-guests">Expected Guest Count <span aria-hidden="true">*</span></label>
+                    <input
+                      type="number"
+                      id="book-guests"
+                      name="guests"
+                      min="20"
+                      max="50000"
+                      value="250"
+                      required
+                    />
+                    <span class="field-error" id="error-book-guests" role="alert"></span>
+                  </div>
+
+                  <!-- City / Venue -->
+                  <div class="form-field">
+                    <label for="book-city">City or Venue Preference <span aria-hidden="true">*</span></label>
+                    <input
+                      type="text"
+                      id="book-city"
+                      name="city"
+                      placeholder="e.g. San Francisco · Conservatory"
+                      required
+                    />
+                    <span class="field-error" id="error-book-city" role="alert"></span>
+                  </div>
+
+                  <!-- Production Tier -->
+                  <div class="form-field">
+                    <label for="book-tier">Production Tier <span aria-hidden="true">*</span></label>
+                    <select id="book-tier" name="tier" required>
+                      <option value="Essential Coordination">Essential Coordination</option>
+                      <option value="Signature Full-Service" selected>Signature Full-Service</option>
+                      <option value="Flagship Turnkey Production">Flagship Turnkey Production</option>
+                    </select>
+                    <span class="field-error" id="error-book-tier" role="alert"></span>
+                  </div>
+
+                  <!-- Notes -->
+                  <div class="form-field form-field-full">
+                    <label for="book-notes">Vision, Staging or Catering Notes</label>
+                    <textarea
+                      id="book-notes"
+                      name="notes"
+                      rows="3"
+                      placeholder="Share venue requirements, AV needs, entertainment goals, or multi-day schedule details..."
+                    ></textarea>
+                    <span class="field-error" id="error-book-notes" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-submit-row">
+                  <button type="submit" class="btn btn-gold btn-lg" id="booking-submit-btn">
+                    Submit Event Brief
+                  </button>
+                  <p class="form-privacy-note">
+                    Responds within 4 business hours with venue availability and producer assignment.
+                  </p>
+                </div>
+              </form>
+
+              <!-- Booking Confirmation Receipt (Shown after valid submission) -->
+              <div class="booking-confirmation" id="booking-confirmation" hidden>
+                <div class="confirmation-header">
+                  <span class="confirmation-status">Booking Request Confirmed</span>
+                  <h3 class="confirmation-title">We have received your production brief.</h3>
+                  <p class="confirmation-ref">
+                    Reference ID: <strong id="conf-ref" class="tabular-nums">EVF-2026-0000</strong>
+                  </p>
+                </div>
+                <dl class="confirmation-details" id="conf-details"></dl>
+                <button type="button" class="btn btn-ghost-light" id="book-another-btn">
+                  Submit Another Event Brief
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           IMAGE GALLERY SECTION (With Interactive Filter & Lightbox)
+           ========================================================= -->
+      <section class="section section-light" id="gallery">
+        <div class="container">
+          <div class="gallery-header-row reveal-fade-up">
+            <div>
+              <p class="section-kicker">Production Archive</p>
+              <h2 class="section-title">Selected events across venues and scales.</h2>
+            </div>
+
+            <!-- Interactive Filter Controls -->
+            <div class="gallery-filters" role="tablist" aria-label="Filter gallery by event type">
+              <button
+                type="button"
+                class="filter-tab is-active"
+                data-filter="all"
+                role="tab"
+                aria-selected="true"
+              >
+                All Work
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-filter="weddings"
+                role="tab"
+                aria-selected="false"
+              >
+                Weddings &amp; Galas
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-filter="corporate"
+                role="tab"
+                aria-selected="false"
+              >
+                Corporate
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-filter="live"
+                role="tab"
+                aria-selected="false"
+              >
+                Concerts &amp; Sports
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid">
+            <figure
+              class="gallery-item gallery-wide reveal-fade-up"
+              data-category="weddings"
+              data-title="Glass Pavilion Black-Tie Gala"
+              data-meta="Gala &amp; Awards · 640 Guests · Chicago"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect Glass Pavilion Black-Tie Gala in lightbox"
+            >
+              <div class="gallery-img-wrap img-fallback-dark">
+                <img
+                  src="/src/assets/images/hero_eventify_gala_1795834710434.jpg"
+                  alt="Glass Pavilion Black-Tie Gala with warm chandeliers and twilight skyline"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="gallery-overlay">
+                <span class="gallery-meta">Gala &amp; Awards · 640 Guests</span>
+                <span class="gallery-caption">Glass Pavilion Black-Tie Gala</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="gallery-item reveal-fade-up"
+              data-category="weddings"
+              data-title="Conservatory Candlelit Reception"
+              data-meta="Weddings · 320 Guests · San Francisco"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect Conservatory Candlelit Reception in lightbox"
+            >
+              <div class="gallery-img-wrap img-fallback-dark">
+                <img
+                  src="/src/assets/images/event_wedding_1795834710107.jpg"
+                  alt="Conservatory Candlelit Wedding Reception with orchid floral arrangements"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="gallery-overlay">
+                <span class="gallery-meta">Weddings · 320 Guests</span>
+                <span class="gallery-caption">Conservatory Candlelit Reception</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="gallery-item reveal-fade-up"
+              data-category="corporate"
+              data-title="Global Product Keynote Stage"
+              data-meta="Corporate Events · 1,400 Delegates · New York"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect Global Product Keynote Stage in lightbox"
+            >
+              <div class="gallery-img-wrap img-fallback-dark">
+                <img
+                  src="/src/assets/images/event_corporate_1795834711805.jpg"
+                  alt="Executive keynote presentation on curved stage screen"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="gallery-overlay">
+                <span class="gallery-meta">Corporate Events · 1,400 Delegates</span>
+                <span class="gallery-caption">Global Product Keynote Stage</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="gallery-item reveal-fade-up"
+              data-category="weddings"
+              data-title="Skyline Terrace 40th Soiree"
+              data-meta="Birthdays · 75 Guests · London"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect Skyline Terrace 40th Soiree in lightbox"
+            >
+              <div class="gallery-img-wrap img-fallback-dark">
+                <img
+                  src="/src/assets/images/event_birthday_1795834710561.jpg"
+                  alt="Rooftop birthday dinner under warm amber lights overlooking city skyline"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="gallery-overlay">
+                <span class="gallery-meta">Birthdays · 75 Guests</span>
+                <span class="gallery-caption">Skyline Terrace 40th Soiree</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="gallery-item reveal-fade-up"
+              data-category="live"
+              data-title="Summer Amphitheater Headline Tour"
+              data-meta="Concerts · 18,500 Attendees · Austin"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect Summer Amphitheater Headline Tour in lightbox"
+            >
+              <div class="gallery-img-wrap img-fallback-dark">
+                <img
+                  src="/src/assets/images/event_concert_1795834712157.jpg"
+                  alt="Live concert mainstage with gold and purple lighting beams"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="gallery-overlay">
+                <span class="gallery-meta">Concerts · 18,500 Attendees</span>
+                <span class="gallery-caption">Summer Amphitheater Headline Tour</span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="gallery-item gallery-wide reveal-fade-up"
+              data-category="live"
+              data-title="National Championship Night Final"
+              data-meta="Sports · 38,000 Spectators · Seattle"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect National Championship Night Final in lightbox"
+            >
+              <div class="gallery-img-wrap img-fallback-dark">
+                <img
+                  src="/src/assets/images/event_sports_1795834711742.jpg"
+                  alt="Night championship stadium match under architectural floodlights"
+                  class="zoom-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="gallery-overlay">
+                <span class="gallery-meta">Sports · 38,000 Spectators</span>
+                <span class="gallery-caption">National Championship Night Final</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           TESTIMONIALS SLIDER SECTION
+           ========================================================= -->
+      <section class="section section-navy" id="testimonials">
+        <div class="container">
+          <div class="testimonials-top reveal-fade-up">
+            <div>
+              <p class="section-kicker section-kicker-gold">Client Outcomes</p>
+              <h2 class="section-title section-title-light">
+                Verified feedback from hosts, founders, and festival directors.
+              </h2>
+            </div>
+
+            <div class="slider-controls">
+              <button
+                type="button"
+                class="slider-btn"
+                id="testimonial-prev"
+                aria-label="Previous testimonial"
+              >
+                &larr;
+              </button>
+              <button
+                type="button"
+                class="slider-btn"
+                id="testimonial-next"
+                aria-label="Next testimonial"
+              >
+                &rarr;
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="testimonial-viewport"
+            id="testimonial-viewport"
+            aria-roledescription="carousel"
+            aria-label="Client testimonials"
+          >
+            <div class="testimonial-track" id="testimonial-track">
+              <!-- Slide 1 -->
+              <article class="testimonial-slide">
+                <p class="testimonial-outcome">
+                  1,400 Delegates Checked In Within 18 Minutes · Zero AV Cue Delays
+                </p>
+                <blockquote class="testimonial-quote">
+                  &ldquo;Before Eventify, our annual developer summit struggled with disjointed AV
+                  contractors and slow badge lines. Their command team unified stage engineering
+                  and NFC check-in, cutting queue times by 68% while delivering our cleanest keynote
+                  broadcast to date.&rdquo;
+                </blockquote>
+                <div class="testimonial-author">
+                  <span class="author-name">Marcus Vance</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="author-role">VP of Brand Experience, Veridian Cloud</span>
+                </div>
+              </article>
+
+              <!-- Slide 2 -->
+              <article class="testimonial-slide">
+                <p class="testimonial-outcome">
+                  320-Guest Conservatory Wedding · 3-Day Multi-Venue Logistics
+                </p>
+                <blockquote class="testimonial-quote">
+                  &ldquo;Planning a three-day destination wedding across a historic conservatory and
+                  waterfront hotel felt overwhelming until Eventify built our master run sheet.
+                  Every floral installation, lighting shift, and shuttle arrival happened invisibly
+                  on schedule.&rdquo;
+                </blockquote>
+                <div class="testimonial-author">
+                  <span class="author-name">Claire &amp; Daniel Okafor</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="author-role">Private Wedding Clients, San Francisco</span>
+                </div>
+              </article>
+
+              <!-- Slide 3 -->
+              <article class="testimonial-slide">
+                <p class="testimonial-outcome">
+                  16,000 Campus Festival Attendees · +38% Sponsor Revenue YoY
+                </p>
+                <blockquote class="testimonial-quote">
+                  &ldquo;Our student committee needed professional rigging and sponsor-ready
+                  pavilions rather than ad-hoc tents. Eventify engineered two main stages, secured
+                  municipal permits four weeks ahead of deadline, and helped lift sponsor retention
+                  to 92%.&rdquo;
+                </blockquote>
+                <div class="testimonial-author">
+                  <span class="author-name">Priya Nair</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="author-role">Festival Director, Westbridge University Arts Council</span>
+                </div>
+              </article>
+
+              <!-- Slide 4 -->
+              <article class="testimonial-slide">
+                <p class="testimonial-outcome">
+                  24-Team Regional Cup · Broadcast Lighting &amp; VIP Hospitality
+                </p>
+                <blockquote class="testimonial-quote">
+                  &ldquo;Transitioning our championship finals from daytime play to a prime-time
+                  night broadcast required strict stadium lighting calibration and VIP suite
+                  catering. Eventify delivered turnkey match-day operations across all four venue
+                  gates.&rdquo;
+                </blockquote>
+                <div class="testimonial-author">
+                  <span class="author-name">Henrik Lindholm</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="author-role">Operations Director, Pacific Premier Athletics</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Select testimonial">
+            <button type="button" class="slider-dot is-active" data-slide="0" aria-label="Testimonial 1" aria-selected="true"></button>
+            <button type="button" class="slider-dot" data-slide="1" aria-label="Testimonial 2" aria-selected="false"></button>
+            <button type="button" class="slider-dot" data-slide="2" aria-label="Testimonial 3" aria-selected="false"></button>
+            <button type="button" class="slider-dot" data-slide="3" aria-label="Testimonial 4" aria-selected="false"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           CONTACT SECTION
+           ========================================================= -->
+      <section class="section section-light" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-info reveal-slide-left">
+            <p class="section-kicker">Direct Studio Desk</p>
+            <h2 class="section-title">Have a venue, partnership, or press inquiry?</h2>
+            <p class="section-lead">
+              Reach our regional production studios directly for vendor onboarding, technical
+              specs, or custom multi-city tours.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <span class="detail-label">Production Headquarters</span>
+                <p class="detail-value">548 Market Street, Suite 410, San Francisco, CA</p>
+              </div>
+              <div class="contact-detail-item">
+                <span class="detail-label">Direct Producer Email</span>
+                <p class="detail-value">
+                  <a href="mailto:hello@eventify.studio">hello@eventify.studio</a>
+                </p>
+              </div>
+              <div class="contact-detail-item">
+                <span class="detail-label">24/7 Show-Week Hotline</span>
+                <p class="detail-value tabular-nums">
+                  <a href="tel:+14158904210">+1 (415) 890-4210</a>
+                </p>
+              </div>
+              <div class="contact-detail-item">
+                <span class="detail-label">Studio Hours</span>
+                <p class="detail-value">Monday – Saturday · 09:00 – 19:00 PST</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal-slide-right">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-field">
+                <label for="contact-name">Your Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Full name"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="error-contact-name" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@domain.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" id="error-contact-email" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject">Inquiry Topic <span aria-hidden="true">*</span></label>
+                <select id="contact-subject" name="subject" required>
+                  <option value="">Select a topic</option>
+                  <option value="General Production Inquiry">General Production Inquiry</option>
+                  <option value="Vendor &amp; Venue Partnership">Vendor &amp; Venue Partnership</option>
+                  <option value="Corporate Retainer">Corporate Annual Retainer</option>
+                  <option value="Press &amp; Media">Press &amp; Media</option>
+                </select>
+                <span class="field-error" id="error-contact-subject" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell us how our production desk can assist..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-contact-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-navy btn-lg btn-full">Send Message</button>
+            </form>
+
+            <div class="contact-success" id="contact-success" hidden>
+              <h3>Message Sent</h3>
+              <p id="contact-success-text">
+                Thank you for reaching out. A producer from our studio desk will respond within one
+                business day.
+              </p>
+              <button type="button" class="btn btn-outline-dark" id="contact-reset-btn">
+                Send Another Inquiry
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER
+         ========================================================= -->
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <div class="footer-brand-col">
+          <a href="#hero" class="brand-wordmark">Eventify</a>
+          <p class="footer-tagline">
+            Architectural event management and live technical production for private milestones,
+            corporate summits, concerts, campus festivals, and sports arenas.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Event Verticals</h3>
+          <ul>
+            <li><a href="#events" data-footer-book="Weddings">Weddings</a></li>
+            <li><a href="#events" data-footer-book="Birthdays">Birthdays</a></li>
+            <li><a href="#events" data-footer-book="Corporate Events">Corporate Events</a></li>
+            <li><a href="#events" data-footer-book="Concerts">Concerts</a></li>
+            <li><a href="#events" data-footer-book="College Festivals">College Festivals</a></li>
+            <li><a href="#events" data-footer-book="Sports">Sports</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Studio</h3>
+          <ul>
+            <li><a href="#about">About Eventify</a></li>
+            <li><a href="#services">Production Services</a></li>
+            <li><a href="#gallery">Event Archive</a></li>
+            <li><a href="#testimonials">Client Outcomes</a></li>
+            <li><a href="#booking">Book an Event</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Connect</h3>
+          <ul>
+            <li><a href="mailto:hello@eventify.studio">hello@eventify.studio</a></li>
+            <li><a href="tel:+14158904210">+1 (415) 890-4210</a></li>
+            <li><a href="#contact">Studio Desk</a></li>
+            <li><span>San Francisco · New York · London</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; <span id="footer-year">2026</span> Eventify Production Group. All rights reserved.</p>
+        <button type="button" class="back-to-top" id="back-to-top">Back to top &uarr;</button>
+      </div>
+    </footer>
+
+    <!-- =========================================================
+         GALLERY LIGHTBOX MODAL
+         ========================================================= -->
+    <div
+      class="lightbox"
+      id="gallery-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+      hidden
+    >
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      <div class="lightbox-dialog">
+        <button
+          type="button"
+          class="lightbox-close"
+          id="lightbox-close"
+          aria-label="Close gallery preview"
+        >
+          &times;
+        </button>
+        <div class="lightbox-media">
+          <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+        </div>
+        <div class="lightbox-bar">
+          <div>
+            <p class="lightbox-meta" id="lightbox-meta"></p>
+            <h3 class="lightbox-title" id="lightbox-title"></h3>
+          </div>
+          <div class="lightbox-nav">
+            <button type="button" class="slider-btn" id="lightbox-prev" aria-label="Previous image">
+              &larr;
+            </button>
+            <button type="button" class="slider-btn" id="lightbox-next" aria-label="Next image">
+              &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
